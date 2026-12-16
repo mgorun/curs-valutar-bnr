@@ -29,5 +29,12 @@
     "AED": {"name": "Dirhamul Emiratelor Arabe", "flag_suffix": "ae"},
     "THB": {"name": "Bahtul thailandez", "flag_suffix": "th"},
     "XAU": {"name": "Gramul de aur", "flag_suffix": ""},
-    "XDR": {"name": "DST", "flag_suffix": ""}
+    "XDR": {"name": "DST", "flag_suffix": ""},
+    "HKD": {"name": "Dolarul din Hong Kong","flag_suffix": "hk"},
+    "IDR": {"name": "Rupia indoneziană", "flag_suffix": "id"},
+    "ILS": {"name": "Shekelul israelian", "flag_suffix": "il"},
+    "ISK": {"name": "Coroana islandeză", "flag_suffix": "is"},
+    "MYR": {"name": "Ringgitul malaezian", "flag_suffix": "my"},
+    "PHP": {"name": "Peso-ul filipinez", "flag_suffix": "ph"},
+    "SGD": {"name": "Dolarul singaporez", "flag_suffix": "sg"}
 }
